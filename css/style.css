@@ -1,13 +1,70 @@
+/*STARTSIDA*/
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    }
+
+    h2 {
+       text-align: center;
+    }
+
+    
+    body {
+        background: pink;
+    }
+    
+    .container {
+        display: flex;
+        justify-content: center;
+        flex-wrap: nowrap;
+    }
+    
+    .card {
+        background: white;
+        width: 270px;
+        margin: 10px;
+        border-radius: 15px 15px 0 0;
+    }
+    
+    .card-image {
+        background-color: aqua;
+        height: 170px;
+        margin-bottom: 15px;
+        background-size: cover;
+    }
+    
+    .cat-1 {
+        background-image: url('https://images.openai.com/static-rsc-4/iCWeI3AQiHZwHiF1FZ_unNadWJRbO9hCGRwwG2A-TVJFBDqnS9hIfAV5BOZhyBQR83Gof7qKgJkJFXQdxk2ArfVof-nN7mlM20XDTSbiPcDIh_robJt_UupwUoY8jBuA71xXYLtKpBGhj7hN8L6tw7_3Er9J39slE3AYqDi_uxA?purpose=inline');
+    }
+    
+    .cat-2 {
+        background-image: url('https://viivilla.se/wp-content/uploads/2019/10/c04b33ec-c02d-5be6-b36d-d91ee57c0ba9.jpeg');
+    }
+    
+    .cat-3 {
+        background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsC8ir_1bMp9LljX0mNPE2n2fMW7XJWlDIfchmYl8hMfDx6tiM10aKM2I&s=10');
+    }
+    
+    .card p {
+        padding: 10px;
+    }
+    
+    .card a {
+        background-color: purple;
+        color: white;
+        padding: 15px 20px;
+        display: block;
+        text-align: center;
+        margin: 20px 50px;
+    }
+
+/*PRODUKT SIDA*/
 * {
     box-sizing: border-box;
 }
 
-body {
-    margin: 0;
-    font-family: Arial, Helvetica, sans-serif;
-}
-
-.container {
+.container2 {
     display: grid;
 
     grid-template-areas:
@@ -30,11 +87,16 @@ header {
     padding: 15px;
 }
 
+footer {
+    grid-area: footer;
+    background-color:darkmagenta;
+    padding: 15px;
+}
+
 nav {
     grid-area: nav;
-    background-color: lightgray;
+    background-color: whitesmoke;
     padding: 20px;
-
     display: flex;
     flex-direction: column;
     gap: 15px;
@@ -47,13 +109,61 @@ nav a {
 
 main {
     grid-area: main;
-    background-color: lightblue;
+    background-color: white;
     padding: 20px;
 }
 
 .bilder {
     grid-area: bilder;
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    gap: 15px;
+}
 
+/*Info*/
+.container3 {
+    display: grid;
+
+    grid-template-areas:
+        "header2 header2 header2"
+        "fakta main2 bilder2"
+        "bilder2 main2 fakta"
+        "fakta main2 bilder2"
+        "footer footer footer";
+
+    grid-template-columns: 200px 2fr 1fr ;
+    grid-template-rows: 100px 1fr 100px;
+
+    gap: 15px;
+    min-height: 100vh;
+    padding: 15px;
+}
+
+
+.header2 {
+    grid-area: header2;
+    background-color: purple;
+    text-align: center;
+    padding: 15px;
+}
+
+.fakta {
+    grid-area: fakta;
+    background-color: whitesmoke;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+main2 {
+    grid-area: main;
+    background-color: white;
+    padding: 20px;
+}
+
+.bilder2 {
+    grid-area: bilder;
     display: grid;
     grid-template-rows: 1fr 1fr;
     gap: 15px;
